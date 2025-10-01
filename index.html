@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/output.css" />
+    <title>JavaScript | API</title>
+    <style>
+      .informations > span,
+      p {
+        display: inline-block;
+      }
+      .center-joy {
+        width: 80%;
+        max-width: 1100px;
+        margin: 20px auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="navbar bg-base-100 shadow-sm">
+      <div class="flex-1">
+        <div class="flex justify-center items-center">
+          <a class="btn btn-ghost text-3xl">Beckend Bilan ishlash</a>
+        </div>
+      </div>
+    </div>
+    <div class="center-joy">
+      <div class="hidden grid grid-cols-3 gap-5" id="loader">
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-sm">
+          <div class="card-body">
+            <div class="skeleton h-[27px] w-50 mb-3"></div>
+            <div class="skeleton h-[10px] w-70"></div>
+            <div class="grid grid-cols-2 gap-1">
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+              <div class="skeleton h-[10px] w-30 mt-2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hidden" id="error">
+      <h2 class="text-3xl font-medium">Xatolik yuz berdi</h2>
+    </div>
+    <div class="center-joy">
+      <div class="grid grid-cols-3 gap-5" id="parent"></div>
+    </div>
+
+    <template id="cardTemp">
+      <div class="card w-96 bg-base-100 shadow-sm">
+        <div class="card-body">
+          <h2 class="card-title"></h2>
+          <p class="description"></p>
+          <div class="informations grid grid-cols-2 gap-1">
+            <span
+              >Turi:
+              <p class="trim"></p
+            ></span>
+
+            <span
+              >Avlodi:
+              <p class="generation"></p
+            ></span>
+            <span
+              >Yili:
+              <p class="year"></p
+            ></span>
+
+            <span
+              >Rangi:
+              <p class="colorName"></p
+            ></span>
+
+            <span
+              >Kategorya:
+              <p class="category"></p
+            ></span>
+
+            <span
+              >Eshiklar soni:
+              <p class="doorCount"></p
+            ></span>
+
+            <span
+              >O'rindiqlar soni:
+              <p class="seatCount"></p
+            ></span>
+
+            <span
+              >Yuqori tezlik:
+              <p class="maxSpeed"></p
+            ></span>
+
+            <span
+              >Tezlanish:
+              <p class="acceleration"></p
+            ></span>
+
+            <span
+              >Mator:
+              <p class="engine"></p
+            ></span>
+
+            <span
+              >Ot kuchi:
+              <p class="horsepower"></p
+            ></span>
+
+            <span
+              >Yoqilg'i turi:
+              <p class="fuelType"></p
+            ></span>
+
+            <span
+              >Yoqilg'i sarfi:
+              <p class="fuelConsumption"></p
+            ></span>
+
+            <span
+              >Davlat:
+              <p class="country"></p
+            ></span>
+          </div>
+        </div>
+      </div>
+    </template>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
