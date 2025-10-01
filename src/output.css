@@ -1,11 +1,8 @@
 /*! tailwindcss v4.1.13 | MIT License | https://tailwindcss.com */
 @layer properties;
 @layer theme, base, components, utilities;
-
 @layer theme {
-
-  :root,
-  :host {
+  :root, :host {
     --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
       "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
@@ -24,22 +21,14 @@
     --default-mono-font-family: var(--font-mono);
   }
 }
-
 @layer base {
-
-  *,
-  ::after,
-  ::before,
-  ::backdrop,
-  ::file-selector-button {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
     border: 0 solid;
   }
-
-  html,
-  :host {
+  html, :host {
     line-height: 1.5;
     -webkit-text-size-adjust: 100%;
     tab-size: 4;
@@ -48,117 +37,74 @@
     font-variation-settings: var(--default-font-variation-settings, normal);
     -webkit-tap-highlight-color: transparent;
   }
-
   hr {
     height: 0;
     color: inherit;
     border-top-width: 1px;
   }
-
   abbr:where([title]) {
     -webkit-text-decoration: underline dotted;
     text-decoration: underline dotted;
   }
-
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
+  h1, h2, h3, h4, h5, h6 {
     font-size: inherit;
     font-weight: inherit;
   }
-
   a {
     color: inherit;
     -webkit-text-decoration: inherit;
     text-decoration: inherit;
   }
-
-  b,
-  strong {
+  b, strong {
     font-weight: bolder;
   }
-
-  code,
-  kbd,
-  samp,
-  pre {
+  code, kbd, samp, pre {
     font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);
     font-feature-settings: var(--default-mono-font-feature-settings, normal);
     font-variation-settings: var(--default-mono-font-variation-settings, normal);
     font-size: 1em;
   }
-
   small {
     font-size: 80%;
   }
-
-  sub,
-  sup {
+  sub, sup {
     font-size: 75%;
     line-height: 0;
     position: relative;
     vertical-align: baseline;
   }
-
   sub {
     bottom: -0.25em;
   }
-
   sup {
     top: -0.5em;
   }
-
   table {
     text-indent: 0;
     border-color: inherit;
     border-collapse: collapse;
   }
-
   :-moz-focusring {
     outline: auto;
   }
-
   progress {
     vertical-align: baseline;
   }
-
   summary {
     display: list-item;
   }
-
-  ol,
-  ul,
-  menu {
+  ol, ul, menu {
     list-style: none;
   }
-
-  img,
-  svg,
-  video,
-  canvas,
-  audio,
-  iframe,
-  embed,
-  object {
+  img, svg, video, canvas, audio, iframe, embed, object {
     display: block;
     vertical-align: middle;
   }
-
-  img,
-  video {
+  img, video {
     max-width: 100%;
     height: auto;
   }
-
-  button,
-  input,
-  select,
-  optgroup,
-  textarea,
-  ::file-selector-button {
+  button, input, select, optgroup, textarea, ::file-selector-button {
     font: inherit;
     font-feature-settings: inherit;
     font-variation-settings: inherit;
@@ -168,96 +114,66 @@
     background-color: transparent;
     opacity: 1;
   }
-
   :where(select:is([multiple], [size])) optgroup {
     font-weight: bolder;
   }
-
   :where(select:is([multiple], [size])) optgroup option {
     padding-inline-start: 20px;
   }
-
   ::file-selector-button {
     margin-inline-end: 4px;
   }
-
   ::placeholder {
     opacity: 1;
   }
-
-  @supports (not (-webkit-appearance: -apple-pay-button)) or (contain-intrinsic-size: 1px) {
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
     ::placeholder {
       color: currentcolor;
-
       @supports (color: color-mix(in lab, red, red)) {
         color: color-mix(in oklab, currentcolor 50%, transparent);
       }
     }
   }
-
   textarea {
     resize: vertical;
   }
-
   ::-webkit-search-decoration {
     -webkit-appearance: none;
   }
-
   ::-webkit-date-and-time-value {
     min-height: 1lh;
     text-align: inherit;
   }
-
   ::-webkit-datetime-edit {
     display: inline-flex;
   }
-
   ::-webkit-datetime-edit-fields-wrapper {
     padding: 0;
   }
-
-  ::-webkit-datetime-edit,
-  ::-webkit-datetime-edit-year-field,
-  ::-webkit-datetime-edit-month-field,
-  ::-webkit-datetime-edit-day-field,
-  ::-webkit-datetime-edit-hour-field,
-  ::-webkit-datetime-edit-minute-field,
-  ::-webkit-datetime-edit-second-field,
-  ::-webkit-datetime-edit-millisecond-field,
-  ::-webkit-datetime-edit-meridiem-field {
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
     padding-block: 0;
   }
-
   ::-webkit-calendar-picker-indicator {
     line-height: 1;
   }
-
   :-moz-ui-invalid {
     box-shadow: none;
   }
-
-  button,
-  input:where([type="button"], [type="reset"], [type="submit"]),
-  ::file-selector-button {
+  button, input:where([type="button"], [type="reset"], [type="submit"]), ::file-selector-button {
     appearance: button;
   }
-
-  ::-webkit-inner-spin-button,
-  ::-webkit-outer-spin-button {
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
     height: auto;
   }
-
   [hidden]:where(:not([hidden="until-found"])) {
     display: none !important;
   }
 }
-
 @layer utilities {
   .btn {
     :where(&) {
       width: unset;
     }
-
     display: inline-flex;
     flex-shrink: 0;
     cursor: pointer;
@@ -277,10 +193,7 @@
     font-size: var(--fontsize, 0.875rem);
     font-weight: 600;
     outline-color: var(--btn-color, var(--color-base-content));
-    transition-property: color,
-    background-color,
-    border-color,
-    box-shadow;
+    transition-property: color, background-color, border-color, box-shadow;
     transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
     transition-duration: 0.2s;
     border-start-start-radius: var(--join-ss, var(--radius-field));
@@ -288,130 +201,99 @@
     border-end-start-radius: var(--join-es, var(--radius-field));
     border-end-end-radius: var(--join-ee, var(--radius-field));
     background-color: var(--btn-bg);
-    background-size: auto,
-    calc(var(--noise) * 100%);
-    background-image: none,
-    var(--btn-noise);
+    background-size: auto, calc(var(--noise) * 100%);
+    background-image: none, var(--btn-noise);
     border-width: var(--border);
     border-style: solid;
     border-color: var(--btn-border);
     text-shadow: 0 0.5px oklch(100% 0 0 / calc(var(--depth) * 0.15));
     touch-action: manipulation;
-    box-shadow: 0 0.5px 0 0.5px oklch(100% 0 0 / calc(var(--depth) * 6%)) inset,
-    var(--btn-shadow);
+    box-shadow: 0 0.5px 0 0.5px oklch(100% 0 0 / calc(var(--depth) * 6%)) inset, var(--btn-shadow);
     --size: calc(var(--size-field, 0.25rem) * 10);
     --btn-bg: var(--btn-color, var(--color-base-200));
     --btn-fg: var(--color-base-content);
     --btn-p: 1rem;
     --btn-border: var(--btn-bg);
-
     @supports (color: color-mix(in lab, red, red)) {
       --btn-border: color-mix(in oklab, var(--btn-bg), #000 calc(var(--depth) * 5%));
     }
-
     --btn-shadow: 0 3px 2px -2px var(--btn-bg),
     0 4px 3px -2px var(--btn-bg);
-
     @supports (color: color-mix(in lab, red, red)) {
       --btn-shadow: 0 3px 2px -2px color-mix(in oklab, var(--btn-bg) calc(var(--depth) * 30%), #0000),
-        0 4px 3px -2px color-mix(in oklab, var(--btn-bg) calc(var(--depth) * 30%), #0000);
+    0 4px 3px -2px color-mix(in oklab, var(--btn-bg) calc(var(--depth) * 30%), #0000);
     }
-
     --btn-noise: var(--fx-noise);
-
     .prose & {
       text-decoration-line: none;
     }
-
     @media (hover: hover) {
       &:hover {
         --btn-bg: var(--btn-color, var(--color-base-200));
-
         @supports (color: color-mix(in lab, red, red)) {
           --btn-bg: color-mix(in oklab, var(--btn-color, var(--color-base-200)), #000 7%);
         }
       }
     }
-
-    &:focus-visible,
-    &:has(:focus-visible) {
+    &:focus-visible, &:has(:focus-visible) {
       outline-width: 2px;
       outline-style: solid;
       isolation: isolate;
     }
-
     &:active:not(.btn-active) {
       translate: 0 0.5px;
       --btn-bg: var(--btn-color, var(--color-base-200));
-
       @supports (color: color-mix(in lab, red, red)) {
         --btn-bg: color-mix(in oklab, var(--btn-color, var(--color-base-200)), #000 5%);
       }
-
       --btn-border: var(--btn-color, var(--color-base-200));
-
       @supports (color: color-mix(in lab, red, red)) {
         --btn-border: color-mix(in oklab, var(--btn-color, var(--color-base-200)), #000 7%);
       }
-
-      --btn-shadow: 0 0 0 0 oklch(0% 0 0/0),
-      0 0 0 0 oklch(0% 0 0/0);
+      --btn-shadow: 0 0 0 0 oklch(0% 0 0/0), 0 0 0 0 oklch(0% 0 0/0);
     }
-
     &:is(:disabled, [disabled], .btn-disabled) {
       &:not(.btn-link, .btn-ghost) {
         background-color: var(--color-base-content);
-
         @supports (color: color-mix(in lab, red, red)) {
           background-color: color-mix(in oklab, var(--color-base-content) 10%, transparent);
         }
-
         box-shadow: none;
       }
-
       pointer-events: none;
       --btn-border: #0000;
       --btn-noise: none;
       --btn-fg: var(--color-base-content);
-
       @supports (color: color-mix(in lab, red, red)) {
         --btn-fg: color-mix(in oklch, var(--color-base-content) 20%, #0000);
       }
-
       @media (hover: hover) {
         &:hover {
           pointer-events: none;
           background-color: var(--color-neutral);
-
           @supports (color: color-mix(in lab, red, red)) {
             background-color: color-mix(in oklab, var(--color-neutral) 20%, transparent);
           }
-
           --btn-border: #0000;
           --btn-fg: var(--color-base-content);
-
           @supports (color: color-mix(in lab, red, red)) {
             --btn-fg: color-mix(in oklch, var(--color-base-content) 20%, #0000);
           }
         }
       }
     }
-
     &:is(input[type="checkbox"], input[type="radio"]) {
       appearance: none;
-
       &::after {
         content: attr(aria-label);
       }
     }
-
     &:where(input:checked:not(.filter .btn)) {
       --btn-color: var(--color-primary);
       --btn-fg: var(--color-primary-content);
       isolation: isolate;
     }
   }
-
   .card {
     position: relative;
     display: flex;
@@ -421,21 +303,17 @@
     transition: outline 0.2s ease-in-out;
     outline: 0 solid #0000;
     outline-offset: 2px;
-
     &:focus {
       --tw-outline-style: none;
       outline-style: none;
-
       @media (forced-colors: active) {
         outline: 2px solid transparent;
         outline-offset: 2px;
       }
     }
-
     &:focus-visible {
       outline-color: currentColor;
     }
-
     :where(figure:first-child) {
       overflow: hidden;
       border-start-start-radius: inherit;
@@ -443,7 +321,6 @@
       border-end-start-radius: unset;
       border-end-end-radius: unset;
     }
-
     :where(figure:last-child) {
       overflow: hidden;
       border-start-start-radius: unset;
@@ -451,84 +328,66 @@
       border-end-start-radius: inherit;
       border-end-end-radius: inherit;
     }
-
     &:where(.card-border) {
       border: var(--border) solid var(--color-base-200);
     }
-
     &:where(.card-dash) {
       border: var(--border) dashed var(--color-base-200);
     }
-
     &.image-full {
       display: grid;
-
-      >* {
+      > * {
         grid-column-start: 1;
         grid-row-start: 1;
       }
-
-      >.card-body {
+      > .card-body {
         position: relative;
         color: var(--color-neutral-content);
       }
-
       :where(figure) {
         overflow: hidden;
         border-radius: inherit;
       }
-
-      >figure img {
+      > figure img {
         height: 100%;
         object-fit: cover;
         filter: brightness(28%);
       }
     }
-
     figure {
       display: flex;
       align-items: center;
       justify-content: center;
     }
-
     &:has(> input:is(input[type="checkbox"], input[type="radio"])) {
       cursor: pointer;
       user-select: none;
     }
-
     &:has(> :checked) {
       outline: 2px solid currentColor;
     }
   }
-
-  .mt-4 {
-    margin-top: calc(var(--spacing) * 4);
+  .m-50 {
+    margin: calc(var(--spacing) * 50);
   }
-
-  .mt-20 {
-    margin-top: calc(var(--spacing) * 20);
+  .m-\[auto\] {
+    margin: auto;
   }
-
-  .mt-\[100px\] {
-    margin-top: 100px;
+  .mt-2 {
+    margin-top: calc(var(--spacing) * 2);
   }
-
-  .mt-\[1000px\] {
-    margin-top: 1000px;
+  .mt-50 {
+    margin-top: calc(var(--spacing) * 50);
   }
-
   .mr-auto {
     margin-right: auto;
   }
-
   .mb-3 {
     margin-bottom: calc(var(--spacing) * 3);
   }
-
   .ml-auto {
     margin-left: auto;
   }
-
   .navbar {
     display: flex;
     width: 100%;
@@ -536,7 +395,6 @@
     padding: 0.5rem;
     min-height: 4rem;
   }
-
   .card-body {
     display: flex;
     flex: auto;
@@ -544,19 +402,10 @@
     gap: calc(0.25rem * 2);
     padding: var(--card-p, 1.5rem);
     font-size: var(--card-fs, 0.875rem);
-
     :where(p) {
       flex-grow: 1;
     }
   }
-
-  .card-actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-start;
-    gap: calc(0.25rem * 2);
-  }
-
   .card-title {
     display: flex;
     align-items: center;
@@ -564,211 +413,98 @@
     font-size: var(--cardtitle-fs, 1.125rem);
     font-weight: 600;
   }
-
   .flex {
     display: flex;
   }
-
   .grid {
     display: grid;
   }
-
   .hidden {
     display: none;
   }
-
-  .inline-block {
-    display: inline-block;
-  }
-
-  .btn-square {
-    padding-inline: calc(0.25rem * 0);
-    width: var(--size);
-    height: var(--size);
-  }
-
-  .h-4 {
-    height: calc(var(--spacing) * 4);
-  }
-
-  .h-5 {
-    height: calc(var(--spacing) * 5);
-  }
-
-  .h-32 {
-    height: calc(var(--spacing) * 32);
-  }
-
   .h-\[10px\] {
     height: 10px;
   }
-
   .h-\[27px\] {
     height: 27px;
   }
-
-  .w-5 {
-    width: calc(var(--spacing) * 5);
+  .w-30 {
+    width: calc(var(--spacing) * 30);
   }
-
-  .w-20 {
-    width: calc(var(--spacing) * 20);
-  }
-
-  .w-28 {
-    width: calc(var(--spacing) * 28);
-  }
-
-  .w-40 {
-    width: calc(var(--spacing) * 40);
-  }
-
   .w-50 {
     width: calc(var(--spacing) * 50);
   }
-
-  .w-52 {
-    width: calc(var(--spacing) * 52);
-  }
-
   .w-70 {
     width: calc(var(--spacing) * 70);
   }
-
   .w-96 {
     width: calc(var(--spacing) * 96);
   }
-
-  .w-full {
-    width: 100%;
-  }
-
   .flex-1 {
     flex: 1;
   }
-
-  .flex-none {
-    flex: none;
-  }
-
   .skeleton {
     border-radius: var(--radius-box);
     background-color: var(--color-base-300);
-
     @media (prefers-reduced-motion: reduce) {
       transition-duration: 15s;
     }
-
     will-change: background-position;
-    background-image: linear-gradient(105deg, #0000 0% 40%, var(--color-base-100) 50%, #0000 60% 100%);
+    background-image: linear-gradient( 105deg, #0000 0% 40%, var(--color-base-100) 50%, #0000 60% 100% );
     background-size: 200% auto;
     background-repeat: no-repeat;
     background-position-x: -50%;
-
     @media (prefers-reduced-motion: no-preference) {
       animation: skeleton 1.8s ease-in-out infinite;
     }
   }
-
   .grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
   .grid-cols-3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-
-  .grid-cols-4 {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .flex-col {
-    flex-direction: column;
-  }
-
   .items-center {
     align-items: center;
   }
-
   .justify-center {
     justify-content: center;
   }
-
-  .justify-end {
-    justify-content: flex-end;
-  }
-
   .gap-1 {
     gap: calc(var(--spacing) * 1);
   }
-
-  .gap-4 {
-    gap: calc(var(--spacing) * 4);
-  }
-
   .gap-5 {
     gap: calc(var(--spacing) * 5);
   }
-
   .bg-base-100 {
     background-color: var(--color-base-100);
   }
-
-  .stroke-current {
-    stroke: currentcolor;
-  }
-
-  .pt-\[100px\] {
-    padding-top: 100px;
-  }
-
   .align-middle {
     vertical-align: middle;
   }
-
   .text-3xl {
     font-size: var(--text-3xl);
     line-height: var(--tw-leading, var(--text-3xl--line-height));
   }
-
-  .text-4xl {
-    font-size: var(--text-4xl);
-    line-height: var(--tw-leading, var(--text-4xl--line-height));
-  }
-
-  .text-5xl {
-    font-size: var(--text-5xl);
-    line-height: var(--tw-leading, var(--text-5xl--line-height));
-  }
-
-  .text-xl {
-    font-size: var(--text-xl);
-    line-height: var(--tw-leading, var(--text-xl--line-height));
-  }
-
   .font-medium {
     --tw-font-weight: var(--font-weight-medium);
     font-weight: var(--font-weight-medium);
   }
-
   .shadow-sm {
     --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
-
   .btn-ghost {
     &:not(.btn-active, :hover, :active:focus, :focus-visible) {
       --btn-shadow: "";
       --btn-bg: #0000;
       --btn-border: #0000;
       --btn-noise: none;
-
       &:not(:disabled, [disabled], .btn-disabled) {
         outline-color: currentcolor;
         --btn-fg: currentColor;
       }
     }
-
     @media (hover: none) {
       &:hover:not(.btn-active, :active, :focus-visible, :disabled, [disabled], .btn-disabled) {
         --btn-shadow: "";
@@ -779,29 +515,9 @@
       }
     }
   }
-
-  .card-md {
-    .card-body {
-      --card-p: 1.5rem;
-      --card-fs: 0.875rem;
-    }
-
-    .card-title {
-      --cardtitle-fs: 1.125rem;
-    }
-  }
-
-  .btn-primary {
-    --btn-color: var(--color-primary);
-    --btn-fg: var(--color-primary-content);
-  }
 }
-
 @layer base {
-
-  :where(:root),
-  :root:has(input.theme-controller[value=light]:checked),
-  [data-theme=light] {
+  :where(:root),:root:has(input.theme-controller[value=light]:checked),[data-theme=light] {
     color-scheme: light;
     --color-base-100: oklch(100% 0 0);
     --color-base-200: oklch(98% 0 0);
@@ -833,7 +549,6 @@
     --noise: 0;
   }
 }
-
 @layer base {
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme]) {
@@ -869,11 +584,8 @@
     }
   }
 }
-
 @layer base {
-
-  :root:has(input.theme-controller[value=light]:checked),
-  [data-theme=light] {
+  :root:has(input.theme-controller[value=light]:checked),[data-theme=light] {
     color-scheme: light;
     --color-base-100: oklch(100% 0 0);
     --color-base-200: oklch(98% 0 0);
@@ -905,11 +617,8 @@
     --noise: 0;
   }
 }
-
 @layer base {
-
-  :root:has(input.theme-controller[value=dark]:checked),
-  [data-theme=dark] {
+  :root:has(input.theme-controller[value=dark]:checked),[data-theme=dark] {
     color-scheme: dark;
     --color-base-100: oklch(25.33% 0.016 252.42);
     --color-base-200: oklch(23.26% 0.014 253.1);
@@ -941,23 +650,19 @@
     --noise: 0;
   }
 }
-
 @layer base {
   :root {
     --fx-noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.34' numOctaves='4' stitchTiles='stitch'%3E%3C/feTurbulence%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23a)' opacity='0.2'%3E%3C/rect%3E%3C/svg%3E");
   }
 }
-
 @layer base {
   :root {
     scrollbar-color: currentColor #0000;
-
     @supports (color: color-mix(in lab, red, red)) {
       scrollbar-color: color-mix(in oklch, currentColor 35%, #0000) #0000;
     }
   }
 }
-
 @layer base {
   @property --radialprogress {
     syntax: "<percentage>";
@@ -965,182 +670,144 @@
     initial-value: 0%;
   }
 }
-
 @layer base {
-  :root:has(.modal-open, .modal[open], .modal:target, .modal-toggle:checked, .drawer:not([class*="drawer-open"]) > .drawer-toggle:checked) {
+  :root:has( .modal-open, .modal[open], .modal:target, .modal-toggle:checked, .drawer:not([class*="drawer-open"]) > .drawer-toggle:checked ) {
     overflow: hidden;
   }
 }
-
 @layer base {
-  :where( :root:has(.modal-open, .modal[open], .modal:target, .modal-toggle:checked, .drawer:not(.drawer-open) > .drawer-toggle:checked)) {
+  :where( :root:has( .modal-open, .modal[open], .modal:target, .modal-toggle:checked, .drawer:not(.drawer-open) > .drawer-toggle:checked ) ) {
     scrollbar-gutter: stable;
     background-image: linear-gradient(var(--color-base-100), var(--color-base-100));
     --root-bg: var(--color-base-100);
-
     @supports (color: color-mix(in lab, red, red)) {
       --root-bg: color-mix(in srgb, var(--color-base-100), oklch(0% 0 0) 40%);
     }
   }
-
   :where(.modal[open], .modal-open, .modal-toggle:checked + .modal):not(.modal-start, .modal-end) {
     scrollbar-gutter: stable;
   }
 }
-
 @layer base {
-
-  :root,
-  [data-theme] {
+  :root, [data-theme] {
     background-color: var(--root-bg, var(--color-base-100));
     color: var(--color-base-content);
   }
 }
-
 @keyframes rating {
-
-  0%,
-  40% {
+  0%, 40% {
     scale: 1.1;
     filter: brightness(1.05) contrast(1.05);
   }
 }
-
 @keyframes dropdown {
   0% {
     opacity: 0;
   }
 }
-
 @keyframes radio {
   0% {
     padding: 5px;
   }
-
   50% {
     padding: 3px;
   }
 }
-
 @keyframes toast {
   0% {
     scale: 0.9;
     opacity: 0;
   }
-
   100% {
     scale: 1;
     opacity: 1;
   }
 }
-
 @keyframes skeleton {
   0% {
     background-position: 150%;
   }
-
   100% {
     background-position: -50%;
   }
 }
-
 @keyframes progress {
   50% {
     background-position-x: -115%;
   }
 }
-
 @property --tw-font-weight {
   syntax: "*";
   inherits: false;
 }
-
 @property --tw-shadow {
   syntax: "*";
   inherits: false;
   initial-value: 0 0 #0000;
 }
-
 @property --tw-shadow-color {
   syntax: "*";
   inherits: false;
 }
-
 @property --tw-shadow-alpha {
   syntax: "<percentage>";
   inherits: false;
   initial-value: 100%;
 }
-
 @property --tw-inset-shadow {
   syntax: "*";
   inherits: false;
   initial-value: 0 0 #0000;
 }
-
 @property --tw-inset-shadow-color {
   syntax: "*";
   inherits: false;
 }
-
 @property --tw-inset-shadow-alpha {
   syntax: "<percentage>";
   inherits: false;
   initial-value: 100%;
 }
-
 @property --tw-ring-color {
   syntax: "*";
   inherits: false;
 }
-
 @property --tw-ring-shadow {
   syntax: "*";
   inherits: false;
   initial-value: 0 0 #0000;
 }
-
 @property --tw-inset-ring-color {
   syntax: "*";
   inherits: false;
 }
-
 @property --tw-inset-ring-shadow {
   syntax: "*";
   inherits: false;
   initial-value: 0 0 #0000;
 }
-
 @property --tw-ring-inset {
   syntax: "*";
   inherits: false;
 }
-
 @property --tw-ring-offset-width {
   syntax: "<length>";
   inherits: false;
   initial-value: 0px;
 }
-
 @property --tw-ring-offset-color {
   syntax: "*";
   inherits: false;
   initial-value: #fff;
 }
-
 @property --tw-ring-offset-shadow {
   syntax: "*";
   inherits: false;
   initial-value: 0 0 #0000;
 }
-
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
-
-    *,
-    ::before,
-    ::after,
-    ::backdrop {
+    *, ::before, ::after, ::backdrop {
       --tw-font-weight: initial;
       --tw-shadow: 0 0 #0000;
       --tw-shadow-color: initial;
